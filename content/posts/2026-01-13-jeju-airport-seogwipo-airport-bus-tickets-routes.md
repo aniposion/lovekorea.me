@@ -1,7 +1,7 @@
 ---
 title: "Jeju Airport to Seogwipo: Bus 600, ₩5,500, 93–103 Min"
 date: 2026-01-13T08:24:34.185586
-lastmod: 2026-11-13
+lastmod: 2026-12-09
 slug: "jeju-airport-seogwipo-airport-bus-tickets-routes"
 description: "Take bus 600 from Jeju Airport to Seogwipo KAL Hotel for ₩5,500 in about 93–103 minutes, or compare 800/801 stops, fares and airport departure times."
 categories: ["k-travel"]
@@ -28,6 +28,16 @@ monetize:
 | **601** | Jungmun hotels → ICC JEJU; ends there | [₩4,500 to ICC][icc] | [71 min to ICC][out600] | [06:00 / 21:02][out600] | [Arrivals, 1F, Gate 5][icc] |
 
 Times are local Korean time; ride times are calculated from the official timetable's airport and destination columns, excluding waiting and walking. The 801 fare and the 800/801 boarding bays could not be verified today; check those at the airport. The linked fare workbook labels its Registry Office sheet **800-1**, so it does not establish an 801 fare.
+
+## Bus, rental car or a sightseeing tour?
+
+Take the bus if you are staying in one base in Jungmun or Seogwipo and sightseeing by tour or local bus, travelling solo, or missing the documents needed to rent in Korea. Check those requirements in the [Jeju rental car and insurance guide](/posts/jeju-rental-car-booking-insurance-license-price-comparison/). Landing late and tired? Take the bus if it is still running. For sightseeing, compare the [Jeju East day tour routes and pickup options](/posts/jeju-east-day-tour-prices-how-to-book/) with your hotel location.
+
+The bus is the cheaper airport transfer. Compare a rental car below if two or more of you plan several sightseeing days away from the 600/800 stops; skip it for the airport transfer alone. A car only makes sense for the rest of the trip.
+
+*Paid affiliate link: LoveKorea may earn a commission at no extra cost to you.*
+
+{{< offer slot="JEJU_CAR_RENTAL_KLOOK" pos="bus-or-car" >}}
 
 ## Which bus gets you closest to your hotel?
 
@@ -58,10 +68,6 @@ The [official route guide][busguide] also lists **800-1** as a separate morning/
 Open the airport-bound [600/601 timetable][back600] or [800/801 timetable][back800] and read across from your actual boarding stop to **공항 / 국제공항** (airport). **제주터미널** means Jeju Bus Terminal, not the airport. For example, the 801 return sheet lists Registry Office **06:10 → airport 07:22**; that is an arrival at the airport, not a flight departure time.
 
 Check the endpoint before choosing a late return. The final 600/601 rows say **썬호텔 종료** (ends at Sun Hotel), and some late 800/801 rows say **공항미경유** (does not serve the airport). Neither is suitable for reaching the terminal. The 601 return rows begin at ICC, with **X** at earlier coastal stops. For ICC JEJU 1, the venue identifies the airport-bound boarding area as the rotary opposite the convention center. Allow for traffic and your airline's check-in and baggage deadlines.
-
-## Bus, rental car or a sightseeing tour?
-
-Choose the airport bus around your accommodation, then plan sightseeing separately. If you are weighing a car for the rest of the trip, read the [Jeju rental car and insurance guide](/posts/jeju-rental-car-booking-insurance-license-price-comparison/). If you prefer an organized sightseeing day, compare the [Jeju East day tour routes and pickup options](/posts/jeju-east-day-tour-prices-how-to-book/) against your hotel location before booking.
 
 ## Sources and timetable dates
 
