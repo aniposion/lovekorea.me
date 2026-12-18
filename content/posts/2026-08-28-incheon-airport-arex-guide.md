@@ -1,9 +1,9 @@
 ---
-title: "AREX Incheon Airport to Seoul: Fares & Travel Times"
+title: "AREX Express vs All-Stop: ₩13,000 vs ₩4,750 from T1"
 date: 2026-08-28T08:00:00-05:00
 lastmod: 2026-11-13
 slug: "incheon-airport-arex-guide"
-description: "AREX Express from Incheon Airport to Seoul takes 43 minutes from T1 for KRW 13,000, versus KRW 4,750 and 59 minutes on All-Stop; compare T2 and tickets."
+description: "From Incheon Airport T1 to Seoul Station, AREX Express takes 43 minutes for ₩13,000, while All-Stop takes 59 minutes for ₩4,750 with a transit card."
 categories: ["k-travel"]
 topic_pillar: "k-travel"
 target_intent: "booking"
