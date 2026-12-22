@@ -152,3 +152,27 @@ test('analytics unavailability never interferes with navigation', () => {
   instance.click('mailto:admin@yoonisoft.com?subject=LoveKorea%20sponsorship%20inquiry');
   assert.equal(instance.events.length, 0);
 });
+
+test('the public Saju preview records one owned click without query, referrer or private paths', () => {
+  const href = 'https://saju.obanghouse.com/?utm_source=lovekorea&utm_medium=referral&utm_campaign=obang_read&utm_content=preview';
+  const instance = tracker();
+  instance.click(href);
+  assert.equal(instance.events.length, 1);
+  const [command, name, data] = instance.events[0];
+  assert.equal(command, 'event');
+  assert.equal(name, 'owned_shop_click');
+  assert.equal(data.link_url, 'https://saju.obanghouse.com/');
+  assert.equal(data.placement, 'preview');
+  assert.equal(data.campaign, 'obang_read');
+  assert.equal(data.page_path, '/posts/example/');
+  assert.doesNotMatch(JSON.stringify(data), /page-secret|utm_|private/);
+  for (const invalid of [
+    href.replace('/?', '/account?'), href + '#buyer', href + '&token=secret', href + '&utm_source=lovekorea',
+    href.replace('referral', 'organic_social'), href.replace('preview', 'bio'), href.replace('obang_read', 'unknown'),
+    href.replace('https:', 'http:'), href.replace('saju.', 'user@saju.'), href.replace('com/', 'com.example/')
+  ]) instance.click(invalid);
+  assert.equal(instance.events.length, 1);
+  const disabled = tracker({ analytics: false });
+  disabled.click(href);
+  assert.equal(disabled.events.length, 0);
+});

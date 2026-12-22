@@ -63,7 +63,7 @@ Use our [dedicated jjimjilbang guide](/posts/korean-jjimjilbang-guide/) for the 
 
 ## An online starting point for Saju
 
-Curious about Korean birth-chart readings rather than a hands-on class? Obang House is a brand we also operate. Its [free English Saju preview](https://saju.obanghouse.com/) lets you explore a chart overview and a short reading excerpt before deciding whether to buy a full reading; no payment is needed for the preview. This is an online option you can explore without booking a visit in Korea. Treat Saju as cultural interpretation and a prompt for reflection, rather than a guarantee of future events.
+Curious about Korean birth-chart readings rather than a hands-on class? Obang House is a brand we also operate. Its [free English Saju preview](https://saju.obanghouse.com/?utm_source=lovekorea&utm_medium=referral&utm_campaign=obang_read&utm_content=preview) lets you explore a chart overview and a short reading excerpt before deciding whether to buy a full reading; no payment is needed for the preview. This is an online option you can explore without booking a visit in Korea. Treat Saju as cultural interpretation and a prompt for reflection, rather than a guarantee of future events.
 
 ## A message to send the provider
 

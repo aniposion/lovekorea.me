@@ -53,7 +53,7 @@ KOREA_TMONEY_CARD_KLOOK:
   affiliate: true
   provider: klook
   title: "Backup: a physical T-money card for airport pickup"
-  subtitle: "A card to collect on arrival if Wallet setup fails. You still load the balance in Korea."
+  subtitle: "A physical card may help if you can’t top up on your phone or someone needs a separate card."
   url: "https://affiliate.klook.com/redirect?aid=137134&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F18054-klook-t-money-card-seoul%2F"
   cta: "Check T-money card pickup on Klook"
   disclaimer: "Check the pickup counter, hours, included balance (if any) and how to reload before paying."

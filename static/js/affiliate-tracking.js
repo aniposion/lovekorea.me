@@ -55,6 +55,16 @@
       return null;
     }
 
+    // Only the public reading landing page is eligible. Exclude account and order URLs.
+    if (url.origin === 'https://saju.obanghouse.com' && url.pathname === '/' &&
+        !url.username && !url.password && !url.hash) {
+      var tags = url.searchParams;
+      if (tags.get('utm_source') === 'lovekorea' && tags.get('utm_medium') === 'referral' &&
+          tags.get('utm_campaign') === 'obang_read' && tags.get('utm_content') === 'preview' &&
+          Array.from(tags).length === 4) return url;
+      return null;
+    }
+
     if (url.protocol !== 'https:' ||
         (url.hostname !== 'obanghouse.com' && url.hostname !== 'www.obanghouse.com') ||
         url.searchParams.get('utm_source') !== 'lovekorea') {
